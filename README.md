@@ -8,7 +8,7 @@ This branch contains the initial site. It is intended to be served at [talentand
 
 - `index.html` — Home
 - `about.html` — About
-- `apps.html` — Apps (both coming soon)
+- `apps.html` — Apps (prayer request app coming soon)
 - `contact.html` — Contact (legal name, address, phone placeholder, email)
 - `privacy.html` — Privacy Policy (draft, December 2026)
 - `support.html` — Support

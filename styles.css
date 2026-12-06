@@ -258,7 +258,7 @@ h3 {
 
 .card-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(16.5rem, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(16.5rem, 22rem));
   gap: 1.25rem;
   margin: 2rem 0 0;
 }
