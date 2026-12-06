@@ -335,17 +335,6 @@ address {
   margin-bottom: 0;
 }
 
-.phone-placeholder {
-  display: inline-block;
-  padding: 0.05rem 0.4rem;
-  border: 1px dashed var(--draft-line);
-  border-radius: 0.3rem;
-  background: var(--draft-bg);
-  color: var(--draft-ink);
-  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
-  font-size: 0.95em;
-}
-
 .draft-banner {
   max-width: 46rem;
   margin: 0 0 1.5rem;
